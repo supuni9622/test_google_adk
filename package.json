@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "@google/adk": "^0.3.0"
+  },
+  "name": "test_google_adk",
+  "version": "1.0.0",
+  "description": "",
+  "main": "agent.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/supuni9622/test_google_adk.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/supuni9622/test_google_adk/issues"
+  },
+  "homepage": "https://github.com/supuni9622/test_google_adk#readme",
+  "devDependencies": {
+    "@google/adk-devtools": "^0.3.0"
+  }
+}
